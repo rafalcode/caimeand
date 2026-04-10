@@ -1,0 +1,1 @@
+EXECUTABLES=snake s2
